@@ -21,6 +21,9 @@ import ragApplicationImg from "@/assets/projects/rag-application.webp";
 import chatifyRealTimeChatImg from "@/assets/projects/chatify-real-time-chat.webp";
 import tunehiveMusicStreamingImg from "@/assets/projects/tunehive-music-streaming.webp";
 import fullstackEcommerceImg from "@/assets/projects/fullstack-ecommerce.webp";
+import sevenVowStoriesImg from "@/assets/projects/seven-vow-stories.webp";
+import kuwaitSouvenirsImg from "@/assets/projects/kuwait-souvenirs.webp";
+import mizajImg from "@/assets/projects/mizaj.webp";
 
 export type Project = {
     slug: string;
@@ -107,6 +110,42 @@ export const portfolioData = {
             githubUrl: "https://github.com/ahmedthousifgit571/senseImage",
             gradient: "from-sky-600/20 to-blue-600/20",
             image: senseimageDroneImg
+        },
+        {
+            slug: "mizaj",
+            category: "Websites",
+            title: "Mizaj — Premium Branded Suits Clothing Store Website",
+            description: "Buying a custom suit is a tactile decision, yet most tailoring brands show it as a flat catalogue, so grooms can't picture the fit, the fabric, or the finish before they walk into a store. Mizaj, a premium branded suits store with outlets across South India and Dubai, needed a website as sharp as its tailoring. I built a cinematic, made-to-measure storefront: a real-time 3D hero and suit model rendered with Three.js (React Three Fiber, Drei and post-processing), a rail of looks from wedding suits and tuxedos to sherwanis and bandhgalas, and a Fitting Room where visitors try on styles and fabrics and build a fitting list to book. GSAP scroll storytelling walks through the six-step customisation process, the fabric library, and the 12-store journey from Chennai to Dubai and Bengaluru, with a store locator, reviews and one-tap WhatsApp and call enquiry. Built with Next.js, React and TypeScript, state managed with Zustand, smoothed with Lenis, styled with Tailwind CSS and deployed on Vercel, the site turns browsing into bookings.",
+            tags: ["Client Work", "Fashion", "Premium Suits", "3D / WebGL", "Cinematic"],
+            tech: ["Next.js", "React", "TypeScript", "Three.js", "React Three Fiber", "GSAP", "Zustand", "Lenis", "Tailwind CSS", "Vercel"],
+            liveUrl: "https://mizaj-website-wluk.vercel.app/",
+            githubUrl: "https://github.com/ahmedthousifgit571/mizajWebsite",
+            gradient: "from-zinc-600/20 to-neutral-800/20",
+            image: mizajImg
+        },
+        {
+            slug: "kuwait-souvenirs",
+            category: "Websites",
+            title: "Kuwait Souvenir & More — Souvenir & Gift Shop Website",
+            description: "Souvenir shops sell a sense of place, yet most of them live only on Instagram, where products get lost in the feed and visitors can't tell what's on the shelves or where to find the store. Souvenir & More, a souvenir and gift shop in Kuwait, needed a home of its own. I built a portfolio-style showcase website that puts all of its products and stores front and centre: a stamped-logo wordmark hero with a cut-along-the-line intro, curated collections of mugs, totes, caps, crystal, heritage coins and model dhows, a photo gallery with a lightbox, ready-made gift packs, and a visit section that points shoppers to its stores in Souk Mubarakiya and Al Asima Mall, with WhatsApp ordering built in. Built with Next.js, React and TypeScript, animated with GSAP, Framer Motion and Anime.js, smoothed with Lenis, styled with Tailwind CSS in the shop's own Kuwait red, and deployed on Vercel, the site turns a market stall into a brand people can browse from anywhere.",
+            tags: ["Client Work", "Retail", "Souvenirs & Gifts", "Cinematic", "Frontend"],
+            tech: ["Next.js", "React", "TypeScript", "GSAP", "Framer Motion", "Anime.js", "Lenis", "Tailwind CSS", "Vercel"],
+            liveUrl: "https://kuwait-souvenirs.vercel.app/",
+            githubUrl: "https://github.com/ahmedthousifgit571/kuwaitSouvenirs",
+            gradient: "from-red-600/20 to-rose-700/20",
+            image: kuwaitSouvenirsImg
+        },
+        {
+            slug: "seven-vow-stories",
+            category: "Websites",
+            title: "Seven Vow Stories — Wedding Photography & Film Studio Website",
+            description: "Wedding photographers sell memories, yet most studio websites bury them in endless galleries and generic packages, so couples never feel the story a studio can tell. Seven Vow Stories is a website made specifically for a photography and film studio business. I built an editorial, cinematic experience around the seven vows of an Indian wedding: each vow becomes a themed chapter with its own poster, short film, and photo book, explored through an interactive lookbook with roman-numeral navigation and a story view for every chapter. An archive showcases past couples, an about section lays out the studio's principles, and a guided five-step concierge booking form captures the couple, venue, celebrations, and what to capture, with WhatsApp and email enquiry built in. Built with Next.js and optimised WebP imagery, with a warm haldi-gold palette and elegant serif typography, and deployed on Vercel, the site turns browsing into booking.",
+            tags: ["Client Work", "Photography", "Wedding Studio", "Cinematic", "Frontend"],
+            tech: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Vercel"],
+            liveUrl: "https://sevenvowstories-two.vercel.app/",
+            githubUrl: "https://github.com/ahmedthousifgit571/sevenvowstories",
+            gradient: "from-amber-600/20 to-orange-700/20",
+            image: sevenVowStoriesImg
         },
         {
             slug: "lourtex",
